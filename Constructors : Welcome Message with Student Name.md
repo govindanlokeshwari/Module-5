@@ -11,8 +11,8 @@ To write a Python program that creates a **Student** class with a **default cons
 5. **Execute the Program**: Instantiate the `Student` class and call the `show` method.
 
 ## 🧾 Program
+```
 
-Add code here
 class Student:
 
   def __init__(self):
@@ -25,6 +25,7 @@ class Student:
 
 obj = Student()
 obj.show()
+```
 ## Output
 <img width="362" height="112" alt="image" src="https://github.com/user-attachments/assets/e68084df-cd57-4dde-a706-7e5ab2ba60e4" />
 
